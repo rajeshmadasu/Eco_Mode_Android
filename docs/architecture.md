@@ -1,6 +1,6 @@
 # Architecture Overview
 
-The **Eco Mode Kit** follows clean architectural principles, separating low-level platform telemetry retrieval, scoring calculation, and public-facing manager orchestration.
+**Eco Mode Android** follows clean architectural principles, separating low-level platform telemetry retrieval, scoring calculation, and public-facing manager orchestration.
 
 ---
 

@@ -1,8 +1,6 @@
-# flutter-eco-mode Android/Kotlin 1.0.1
+# Eco Mode Android
 
-This is the native Android/Kotlin version of the requested library.
-
-It has **no Flutter dependency** and can be used from Kotlin or Java Android applications.
+Eco Mode Android 1.0.1 is a native Kotlin library for Android apps written in Kotlin or Java. It combines battery, thermal, memory and network signals into an Eco Score and recommends an operating mode. The `:app` module demonstrates the library in Jetpack Compose.
 
 ## Features
 
@@ -85,20 +83,20 @@ val ecoMode = EcoModeManager.create(
 ## Build
 
 ```bash
-./gradlew :eco-mode:test
-./gradlew :eco-mode:assembleRelease
+./gradlew :android-eco-kit:test
+./gradlew :android-eco-kit:assembleRelease
 ```
 
 AAR:
 
 ```text
-eco-mode/build/outputs/aar/eco-mode-release.aar
+android-eco-kit/build/outputs/aar/android-eco-kit-release.aar
 ```
 
 Local Maven:
 
 ```bash
-./gradlew :eco-mode:publishReleasePublicationToMavenLocal
+./gradlew :android-eco-kit:publishReleasePublicationToMavenLocal
 ```
 
 Then:
@@ -107,7 +105,7 @@ Then:
 repositories { mavenLocal() }
 
 dependencies {
-    implementation("com.example:flutter-eco-mode:1.0.1")
+    implementation("com.example:eco-mode-android:1.0.1")
 }
 ```
 
@@ -125,4 +123,4 @@ The score is a heuristic, not a direct measurement of energy consumption. Calibr
 - Kotlin 2.3.20
 - Android Gradle Plugin 8.13.2
 
-For a long-term native-only product, consider eventually renaming the artifact from `flutter-eco-mode` to `eco-mode-android`; the current name is retained to match the requested product name.
+The Maven artifact is now `eco-mode-android`. Existing Kotlin and Java imports are unchanged.

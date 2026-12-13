@@ -11,6 +11,6 @@ dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
     repositories { google(); mavenCentral() }
 }
-rootProject.name = "flutter-eco-mode-android"
+rootProject.name = "eco-mode-android"
 include(":android-eco-kit")
 include(":app")

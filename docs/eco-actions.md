@@ -1,6 +1,6 @@
 # Eco Actions & Optimization Advisor Reference
 
-When integrating the **Eco Mode Kit** into your application, you can use the computed `EcoStatus.mode` (`NORMAL`, `BALANCED`, `ECO`, `EXTREME_ECO`) to dynamically adjust your app's resource consumption, background polling, network sync frequency, and UI fidelity.
+When integrating **Eco Mode Android** into your application, you can use the computed `EcoStatus.mode` (`NORMAL`, `BALANCED`, `ECO`, `EXTREME_ECO`) to dynamically adjust your app's resource consumption, background polling, network sync frequency, and UI fidelity.
 
 ---
 

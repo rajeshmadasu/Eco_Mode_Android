@@ -1,6 +1,6 @@
-# Getting Started with Android Eco Mode Kit
+# Getting Started with Eco Mode Android
 
-The **Eco Mode Kit** is a lightweight, high-performance Android library designed to monitor device telemetry (Battery, Memory, Thermal status, and Network conditions) and compute a real-time **Eco Score** and **Eco Mode** to optimize your app's power consumption and background resource usage.
+**Eco Mode Android** is a lightweight, high-performance Android library designed to monitor device telemetry (Battery, Memory, Thermal status, and Network conditions) and compute a real-time **Eco Score** and **Eco Mode** to optimize your app's power consumption and background resource usage.
 
 ---
 

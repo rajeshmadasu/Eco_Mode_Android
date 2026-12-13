@@ -9,7 +9,7 @@ import com.example.flutter_ecomode.NetworkInfo
 import com.example.flutter_ecomode.ThermalInfo
 
 /**
- * MVI Contract for the Eco Mode Sample Application.
+ * MVI Contract for the Eco Mode Android demo.
  *
  * Demonstrates strict unidirectional data flow:
  * - EcoUiState: Immutable snapshot of all screen data.

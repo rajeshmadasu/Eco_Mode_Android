@@ -36,7 +36,7 @@ publishing {
         register<MavenPublication>("release") {
             afterEvaluate { from(components["release"]) }
             groupId = "com.example"
-            artifactId = "flutter-eco-mode"
+            artifactId = "eco-mode-android"
             version = "1.0.1"
         }
     }
