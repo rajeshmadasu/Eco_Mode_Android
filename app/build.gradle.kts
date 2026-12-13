@@ -7,11 +7,11 @@ plugins {
 }
 
 android {
-    namespace = "com.example.ecomodesample"
+    namespace = "com.rdoidflow.ecomode"
     compileSdk = 36
 
     defaultConfig {
-        applicationId = "com.example.ecomodesample"
+        applicationId = "com.rdoidflow.ecomode"
         minSdk = 23
         targetSdk = 36
         versionCode = 1

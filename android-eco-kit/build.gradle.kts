@@ -9,7 +9,7 @@ group = "com.example"
 version = "1.0.1"
 
 android {
-    namespace = "com.example.flutter_ecomode"
+    namespace = "com.rdoidflow.ecomode.kit"
     compileSdk = 36
     defaultConfig {
         minSdk = 23

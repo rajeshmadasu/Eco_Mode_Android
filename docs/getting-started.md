@@ -21,8 +21,8 @@ dependencies {
 Initialize `EcoModeManager` using the factory method in your Application class, ViewModel, or Activity:
 
 ```kotlin
-import com.example.flutter_ecomode.EcoModeManager
-import com.example.flutter_ecomode.EcoConfig
+import com.rdoidflow.ecomode.kit.EcoModeManager
+import com.rdoidflow.ecomode.kit.EcoConfig
 
 // Create instance with default configuration
 val ecoModeManager = EcoModeManager.create(context)
