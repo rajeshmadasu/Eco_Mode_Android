@@ -1,6 +1,6 @@
 # Eco Mode Android
 
-Eco Mode Android 1.0.1 is a native Kotlin library for Android apps written in Kotlin or Java. It combines battery, thermal, memory and network signals into an Eco Score and recommends an operating mode. The `:app` module demonstrates the library in Jetpack Compose.
+Eco Mode Android is a native Kotlin library for Android apps written in Kotlin or Java. It combines battery, thermal, memory and network signals into an Eco Score and recommends an operating mode. The `:app` module demonstrates the library in Jetpack Compose.
 
 ## Features
 
