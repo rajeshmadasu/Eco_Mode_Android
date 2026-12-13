@@ -1,0 +1,6 @@
+<resources>
+    <color name="eco_launch_background">#103C42</color>
+    <style name="EcoLaunch" parent="@android:style/Theme.Material.Light.NoActionBar">
+        <item name="android:windowBackground">@drawable/eco_launch</item>
+    </style>
+</resources>

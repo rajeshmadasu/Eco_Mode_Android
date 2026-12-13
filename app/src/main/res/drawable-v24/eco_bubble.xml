@@ -1,0 +1,63 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="288dp" android:height="288dp"
+    android:viewportWidth="288" android:viewportHeight="288">
+    <path android:fillColor="#0B645F" android:pathData="M144,52a92,92 0,1 1,0 184a92,92 0,1 1,0 -184Z" />
+    <path android:pathData="M144,52a92,92 0,1 1,0 184a92,92 0,1 1,0 -184Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:type="radial" android:centerX="140" android:centerY="137" android:gradientRadius="100">
+                <item android:offset="0" android:color="#159887" />
+                <item android:offset="0.62" android:color="#0A6868" />
+                <item android:offset="0.83" android:color="#06404B" />
+                <item android:offset="0.95" android:color="#32BDAC" />
+                <item android:offset="1" android:color="#B5FFF2" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:pathData="M63,154C99,193 188,192 225,141C217,248 85,263 63,154Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startY="161" android:endY="228">
+                <item android:offset="0" android:color="#00A4FFF1" />
+                <item android:offset="0.8" android:color="#609AFFF1" />
+                <item android:offset="1" android:color="#CAEAFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <group android:translateX="90" android:translateY="90" android:pivotX="54"
+        android:pivotY="54" android:scaleX="1.68" android:scaleY="1.68">
+        <!-- Eco Leaf Symbol Right -->
+        <path
+            android:fillColor="#74F8E5"
+            android:pathData="M54,28 C68,28 80,40 80,54 C80,68 68,80 54,80 C54,64 54,42 54,28 Z" />
+
+        <!-- Eco Leaf Symbol Left -->
+        <path
+            android:fillColor="#A7F3E7"
+            android:pathData="M54,28 C40,28 28,40 28,54 C28,68 40,80 54,80 C54,64 54,42 54,28 Z" />
+
+        <!-- Center Energy Speed Stem -->
+        <path
+            android:fillColor="#003731"
+            android:pathData="M52,32 L56,32 L56,76 L52,76 Z" />
+
+        <!-- Energy Spark Gauge Dial -->
+        <path
+            android:fillColor="#FFFFFF"
+            android:pathData="M54,42 A12,12 0 1,1 53.99,42 Z" />
+    </group>
+    <path android:pathData="M66,129C69,77 132,36 191,76C218,95 172,100 139,117C98,138 64,159 66,129Z">
+        <aapt:attr name="android:fillColor">
+            <gradient android:startX="99" android:startY="63" android:endX="131" android:endY="135">
+                <item android:offset="0" android:color="#DAFFFFFF" />
+                <item android:offset="0.48" android:color="#4DFFFFFF" />
+                <item android:offset="1" android:color="#00FFFFFF" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <path android:strokeWidth="1.6" android:strokeColor="#99DBFFF9" android:pathData="M144,52a92,92 0,1 1,0 184a92,92 0,1 1,0 -184Z" />
+    <path android:strokeWidth="5" android:strokeLineCap="round" android:strokeColor="#EBFFFFFF"
+        android:pathData="M80,104Q90,85 111,76" />
+    <path android:strokeWidth="3" android:strokeLineCap="round" android:strokeColor="#C9FFFFFF"
+        android:pathData="M174,222Q209,207 220,173" />
+    <path android:fillColor="#FFFFFF" android:pathData="M119,72a3,3 0,1 1,6 0a3,3 0,1 1,-6 0" />
+</vector>
